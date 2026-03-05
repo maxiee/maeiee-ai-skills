@@ -1,0 +1,4 @@
+interface:
+  display_name: "超长Prompt生成器"
+  short_description: "按指定主题生成可持续维护的中文超长Prompt框架"
+  default_prompt: "请基于这个技能，为主题「[主题名]」生成一份可长期维护的超长 Prompt。"
